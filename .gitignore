@@ -1,0 +1,13 @@
+ node_modules/
+ .next/
+ app/admin/
+ components/admin/
+ admin-panel/
+ .env
+ *.log
+ .next/
+ .env.local
+ tsconfig.tsbuildinfo
+node_modules
+node_modules
+node_modules
